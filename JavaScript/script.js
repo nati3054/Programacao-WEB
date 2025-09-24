@@ -2,7 +2,7 @@ document.getElementById("btnMostrar").addEventListener("click", function(){
     const valor = document.getElementById("entrada").value;
     const resultado = document.getElementById("resultado");
 
-    const novoP = document.getElementById("p");
+    const novoP = document.createElement("p");
     novoP.textContent = "Você digitou: " + valor;
 
     resultado.appendChild(novoP);
